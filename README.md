@@ -7,9 +7,31 @@ TeamFlow provides a centralized workspace for organizing projects, managing task
 
 ## Live Demo
 
-Deployment coming soon.
+[Launch TeamFlow](https://team-flow-gray.vercel.app)
 
-## Features
+TeamFlow is deployed on Vercel and accessible on desktop and mobile devices.
+
+## Screenshots
+
+### Dashboard
+Track task statistics, completion rates, project progress, and recent activity.
+
+![TeamFlow Dashboard](screenshots/dashboard.png)
+
+### Task Management
+Create, edit, organize, search, and filter tasks.
+
+![TeamFlow Tasks](screenshots/tasks.png)
+
+### Project Management
+Organize related tasks into projects and monitor their progress.
+
+![TeamFlow Projects](screenshots/projects.png)
+
+### Kanban Board
+Manage tasks visually across To Do, In Progress, and Completed columns.
+
+![TeamFlow Kanban Board](screenshots/kanban.png)
 
 ### Dashboard
 - Overview of total, completed, pending, and overdue tasks.
@@ -199,12 +221,13 @@ These results represent a single development-time audit of the dashboard. Scores
 
 ## Development and Learning
 
-TeamFlow was developed as a personal Computer Science portfolio project to explore modern frontend development, application architecture, state management, data persistence, and responsive interface design.
+TeamFlow was created as a personal Computer Science project for developing my skills and knowledge of frontend development and creating full-fledged applications.
 
-AI-assisted development tools, including ChatGPT and Claude, were used for planning, code generation, troubleshooting, and implementation guidance.
+During the process, I tried different techniques of designing the interface, managing the components, the application state and data persistence. I was using different online tutorials, development videos and other sources for gaining knowledge about new concepts and for overcoming different obstacles during the development.
 
-The project serves as a foundation for continued hands-on learning, independent feature development, and deeper understanding of software engineering principles.
+One of the major parts of the development process was trying different techniques and implementing fixes to bugs and adding some features to the application to make it better and more functional. It was also a great way to get practical experience with React, TypeScript, responsive design and application architecture.
 
+Creating the application allowed me to develop my frontend development skills and to learn how different features and components combine to create the application.
 ## Project Status
 
 Version 1.0 — Initial frontend release.
